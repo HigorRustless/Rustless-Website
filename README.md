@@ -1,6 +1,6 @@
 # Website Rustless Technology
 
-Homepage técnico-comercial criada a partir do **Rustless Website Master Strategy**.
+Plataforma técnico-comercial multipágina criada a partir do **Rustless Website Master Strategy**.
 
 ## Executar localmente
 
@@ -26,10 +26,21 @@ O projeto já inclui a automação em `.github/workflows/deploy-pages.yml`. Cons
 
 ## Estrutura
 
-- `app/` — página, metadados e sistema visual global.
+- `app/` — 25 páginas estáticas, metadados e sistema visual global.
 - `components/` — navegação, diagramas e elementos interactivos.
-- `data/site.ts` — copy, navegação, ambientes, casos e FAQ editáveis.
-- `public/images/` — activos visuais oficiais já utilizados pela Rustless.
+- `data/platform.ts` — copy estruturada para ambientes, sectores, projetos e recursos.
+- `public/images/` — fotografias reais de campo e ativos oficiais da Rustless.
+
+## Arquitetura publicada
+
+- `/` — entrada técnico-comercial;
+- `/tecnologia` — princípio, arquitetura, componentes, comparação e monitorização;
+- `/solucoes-por-ambiente` — visão geral e quatro páginas de detalhe;
+- `/solucoes-por-sector` — visão geral e seis páginas industriais;
+- `/projectos-resultados` — visão geral e quatro casos documentados;
+- `/empresa`, `/recursos` e `/contactos`.
+
+A tipografia é incorporada no projeto: Archivo para hierarquia, Manrope para leitura e IBM Plex Mono para dados técnicos.
 
 ## Integrações pendentes
 

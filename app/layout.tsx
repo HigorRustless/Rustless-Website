@@ -1,5 +1,10 @@
 import type { Metadata } from "next";
+import "@fontsource-variable/archivo";
+import "@fontsource-variable/manrope";
+import "@fontsource/ibm-plex-mono/400.css";
 import "./globals.css";
+import { Header } from "@/components/Header";
+import { SiteFooter } from "@/components/SiteFooter";
 
 export const metadata: Metadata = {
   title: "Rustless Technology | Protecção estratégica anticorrosiva",
@@ -16,7 +21,7 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="pt-PT">
-      <body>{children}</body>
+      <body><Header />{children}<SiteFooter /></body>
     </html>
   );
 }
